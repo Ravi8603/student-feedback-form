@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+    <style> 
+    body {
+        background-color: light rgb(132, 226, 9); 
+        
+    }
+    h1 {
+        color: darkblue; 
+        background-color: rgb(190, 190, 79);
+        text-align: center; 
+        padding: 15px;
+    }
+    p {
+        color: green;
+        text-align: center;
+        font-size: 18px;
+        font-family: Arial;
+    }
+    form {
+        background-color: white;
+        padding: 20px;
+        margin: 20px;
+        border: 2px solid blue;
+        width: 400px;
+        text-align: "center";
+    }
+    label {
+        color: darkblue;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    input {
+        padding: 8px;
+        border: 1px solid grey;
+        border-radius: 5px;
+    }
+    input [submit]{
+        color: white;
+        background-color: green;
+        padding: 10px;
+        border: none;
+    }
+    input [reset]{
+        color: white;
+        background-color: red;
+        padding: 10px;
+        border: none;
+    }
+    </style>
+</head>
+<body>
+<h1>Student Feedback Form</h1>
+<p>Please fill out the form below.</p>
+
+ <form action="/action_page.php">
+    <label for="Sname">Student Name:</label>
+    <input type="text" id="Sname" name="Sname"><br><br>
+    
+    <label for="Email"> Enter your Email:</label>
+    <input type="Email" id="Email" name="Email"><br><br>
+
+    <label for="pwd">Password:</label><br>
+    <input type="text" id="pwd" name="pwd"><br><br>
+
+    <label for="gender">Gender:</label><br>
+    <input type="radio" id="gender" name="gender">
+    <label for="gender">Male</label><br>
+    <input type="radio" id="gender" name="gender">
+    <label for="gender">Female</label><br><br>
+    
+    <label for="sub">Which subjects do you like?</label><br>
+    <input type="checkbox" id="sub" name="sub">
+    <label for="sub"> Mathematics</label><br>
+    <input type="checkbox" id="sub" name="sub">
+    <label for="sub"> Physics</label><br>
+    <input type="checkbox" id="sub" name="sub">
+    <label for="sub"> Java</label><br><br>
+
+
+    <label for="class">Rate the class:</label>
+       <select id="class" name="class">
+          <option value="Select Rating">Select Rating</option>
+          <option value="Excellent">Excellent</option>
+          <option value="Very Good">Very Good</option>
+          <option value="Good">Good</option>
+          <option value="Average">Average</option>
+          <option value="Poor">Poor</option>
+       </select><br><br>
+       
+       
+    <label for="birthday">Birthday:</label>
+    <input type="date" id="birthday" name="birthday"><br><br>
+
+     <label for="ph.no">Mobile Number:</label>
+     <input type="number" id="pn.no" name="ph.no"><br><br>
+
+
+     <input type="submit">
+     <input type="reset">
+
+    </form>
+
+</body>
+</html>
